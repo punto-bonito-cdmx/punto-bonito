@@ -88,8 +88,8 @@
       "unit": "rebanada",
       "category": "Pasteles",
       "description": "Capas de pan de chocolate, mousse de chocolate y crema de chocolate blanco, cubierta con ganache. Se mantiene en refrigeración.",
-      "stock": null,
-      "status": "disponible",
+      "stock": 0,
+      "status": "agotado",
       "featured": true,
       "images": [
         "fotos/pas-tux-1.webp"
@@ -195,7 +195,7 @@
       "unit": "pieza",
       "category": "Muffins",
       "description": "Muffin grande de chocolate, esponjoso y con mucho sabor a cacao. Ideal con café o leche.",
-      "stock": null,
+      "stock": 3,
       "status": "disponible",
       "featured": true,
       "images": [
